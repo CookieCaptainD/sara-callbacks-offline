@@ -350,12 +350,12 @@ tbody tr:hover td { background: color-mix(in srgb, var(--primary) 5%, transparen
           </div>
           <div class="nota">
             <strong>Por sensibilidade dos dados, descarregue esta página como um único HTML offline. Este é o método preferencial.</strong>
-            Pode também <strong>analisar o ficheiro</strong> aqui mesmo. O navegador processa os dados localmente e não envia o ficheiro original para um servidor.
+            Pode também <strong>analisar o ficheiro</strong>. O navegador processa os dados e não envia o ficheiro original para um servidor.
             <strong>Como usar o ficheiro HTML:</strong>
             <ol>
               <li>Clique em <strong>Descarregar HTML</strong>. Se já analisou, o HTML descarregado <strong>já inclui os dados processados</strong>; antes da análise, descarrega um modelo em branco.</li>
               <li>Abra o ficheiro guardado com o <strong>botão direito do rato</strong> → <strong>Abrir com</strong> → navegador (Chrome/Firefox/Edge), sem servidor e sem rede.</li>
-              <li>Se descarregou <strong>depois da análise</strong>, abra o HTML diretamente; não precisa do Excel original.</li>
+              <li>Se descarregou <strong>depois da análise</strong>, abra o HTML; não precisa do Excel original.</li>
               <li>Se descarregou <strong>antes da análise</strong>, abra o HTML, escolha o <code>.xlsx</code>/<code>.xls</code>, indique o nome da USF e clique em <strong>Analisar ficheiro</strong>.</li>
               <li>Guarde o HTML em local seguro. Contém os dados processados necessários e não inclui dados pessoais de utentes.</li>
             </ol>
@@ -938,7 +938,7 @@ ${sec('02 / Composição', 'Categorias, estados e resultados', 'Como os registos
 ${sec('03 / Profissionais', 'Volume por mecanográfico', 'Identificação pelo número mecanográfico extraído do registo do agente.', panel('Chamadas e fechadas por mecanográfico', imgTag('ch-ag')) + panel('Detalhe por mecanográfico', '<table><thead><tr><th>Mecanográfico</th><th class="num">N</th><th class="num">Fechadas</th><th class="num">%</th><th class="num">Mediana</th><th class="num">P90</th></tr></thead><tbody>' + tabelaHtml('tb-agentes') + '</tbody></table>'))}
 ${sec('04 / Tempos', 'Resolução e carga horária', 'Indicadores de duração calculados a partir dos registos com datas válidas.', panel('Distribuição por percentis', imgTag('ch-dur')) + panel('Indicadores', '<table><thead><tr><th>Indicador</th><th class="num">Valor</th></tr></thead><tbody>' + tabelaHtml('tb-qualidade') + '</tbody></table>') + panel('Chamadas por hora', '<table><thead><tr><th>Hora</th><th class="num">N</th></tr></thead><tbody>' + tabelaHtml('tb-horas') + '</tbody></table>'))}
 ${sec('05 / Registos', 'Dias e categorias', 'Tabelas de apoio para leitura rápida.', '<div class="grid2">' + panel('Dias com mais chamadas', '<table><thead><tr><th>Data</th><th class="num">N</th></tr></thead><tbody>' + tabelaHtml('tb-dias') + '</tbody></table>') + panel('Categorias', '<table><thead><tr><th>Categoria</th><th class="num">N</th></tr></thead><tbody>' + tabelaHtml('tb-cat') + '</tbody></table>') + '</div>')}
-<div class="foot">SARA · ${esc(d.nome)} · ${esc(d.ficheiro || '')} · ${esc(periodo)} · Gerado localmente no navegador</div>
+<div class="foot">SARA · ${esc(d.nome)} · ${esc(d.ficheiro || '')} · ${esc(periodo)} · Gerado no navegador</div>
 <script>
 (function(){
   function fechar(){ try { window.close(); } catch(e) {} }
